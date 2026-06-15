@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOUR. Compliance Forms</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #faf8f3;
+            min-height: 100vh;
+            color: #2a2a2a;
+        }
+        
+        .header {
+            background: #ffffff;
+            border-bottom: 1px solid #e8e3d8;
+            padding: 48px 20px 32px;
+            text-align: center;
+        }
+        
+        .header .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            color: #2a2a2a;
+        }
+        
+        .header p {
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #8b8b7e;
+            font-weight: 500;
+            margin-top: 16px;
+        }
+        
+        .container {
+            max-width: 520px;
+            margin: 48px auto;
+            padding: 0 20px;
+        }
+        
+        .forms-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        
+        .form-btn {
+            display: flex;
+            align-items: center;
+            padding: 20px 24px;
+            background: #ffffff;
+            border: 1px solid #e8e3d8;
+            text-decoration: none;
+            color: #2a2a2a;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            position: relative;
+        }
+        
+        .form-btn:hover {
+            background: #fdfaf4;
+            border-color: #d4c9b8;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        
+        .form-btn:active {
+            transform: scale(0.99);
+        }
+        
+        .form-icon {
+            font-size: 28px;
+            margin-right: 20px;
+            opacity: 0.85;
+            flex-shrink: 0;
+        }
+        
+        .form-content {
+            flex: 1;
+        }
+        
+        .form-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 4px;
+            color: #2a2a2a;
+        }
+        
+        .form-subtitle {
+            font-size: 13px;
+            color: #8b8b7e;
+            line-height: 1.4;
+        }
+        
+        .form-arrow {
+            color: #c9bfb0;
+            font-size: 18px;
+            margin-left: 12px;
+            flex-shrink: 0;
+            transition: transform 0.2s ease;
+        }
+        
+        .form-btn:hover .form-arrow {
+            transform: translateX(3px);
+            color: #999088;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 56px 20px 40px;
+            font-size: 12px;
+            color: #a8a399;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                padding: 36px 20px 24px;
+            }
+            
+            .header .logo {
+                font-size: 32px;
+            }
+            
+            .container {
+                margin: 36px auto;
+            }
+            
+            .forms-grid {
+                gap: 10px;
+            }
+            
+            .form-btn {
+                padding: 18px 20px;
+            }
+            
+            .form-icon {
+                font-size: 24px;
+                margin-right: 16px;
+            }
+            
+            .form-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">FOUR.</div>
+        <p>Event Run Compliance Forms</p>
+    </div>
+    
+    <div class="container">
+        <div class="forms-grid">
+            <!-- Monthly Run Start -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeK7TPSLrg23jyh_fdhu0ah71WRceKIruYc4Ex-pVMfFAikJQ/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">📋</span>
+                <div class="form-content">
+                    <div class="form-title">Monthly Run Start</div>
+                    <div class="form-subtitle">Event details & critical controls</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Prep Day Opening -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfE_fi8zunvrKhJ4JRrLc6gOVHgdLvLjEYP2hRChSbX0ZtGfQ/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">🔪</span>
+                <div class="form-content">
+                    <div class="form-title">Prep Day Opening</div>
+                    <div class="form-subtitle">Opening checks & deliveries</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Prep Day Closing -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSegNVSGGqhbFsRyeJvNJMSqHAjZcoTwBK5LDYcvzVfKa--wIQ/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">🔪</span>
+                <div class="form-content">
+                    <div class="form-title">Prep Day Closing</div>
+                    <div class="form-subtitle">Close-down & handover notes</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Service Opening -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSePeylqBUcqQZyMws0dBBK8Z6pUPIF_K-6qrpp6NDkg214elQ/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">🍽️</span>
+                <div class="form-content">
+                    <div class="form-title">Service Opening</div>
+                    <div class="form-subtitle">Pre-service checks & briefing</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Service Closing -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUsPe1ewP1hewBKoFAKQJS48wwaZ0FeHprstj49VnxcGFNEA/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">🍽️</span>
+                <div class="form-content">
+                    <div class="form-title">Service Closing</div>
+                    <div class="form-subtitle">Close-down & controls checklist</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Temperature Record -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQ95LH6aDFFl0bG3gZ1eH5fSE8xVIhp6CJzsKjSnUqzEiZ4w/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">🌡️</span>
+                <div class="form-content">
+                    <div class="form-title">Temperature Record</div>
+                    <div class="form-subtitle">Fridge, freezer & probe readings</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+            
+            <!-- Cash Tips -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUpHFYHpzqr66CHEgwZiKDa8kmHxft-dS1OfzE-_E2CSztBA/viewform?usp=sharing" class="form-btn" target="_blank">
+                <span class="form-icon">💷</span>
+                <div class="form-content">
+                    <div class="form-title">Cash Tips</div>
+                    <div class="form-subtitle">Record & distribute tips</div>
+                </div>
+                <span class="form-arrow">→</span>
+            </a>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>All responses feed into your master Google Sheet<br/>Responses are timestamped automatically</p>
+    </div>
+</body>
+</html>
